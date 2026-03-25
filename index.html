@@ -3,164 +3,332 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Micah Penney</title>
+        <title>Micah Penney — Full Stack Developer</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link
-            href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap"
+            href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap"
             rel="stylesheet">
-        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="/styles.css">
+        <script src="/script.js"></script>
     </head>
     <body>
 
-        <main>
+        <!-- NAV -->
+        <nav>
+            <a class="nav-logo" href="#top">Micah Penney</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
 
-            <!-- HEADER -->
-            <header>
-                <div class="header-name">
-                    <h1>Micah Penney</h1>
-                    <span class="title">Full-Stack Developer</span>
+        <!-- HERO -->
+        <section class="hero" id="top">
+            <div class="hero-text fade-in">
+                <p class="hero-eyebrow">Full Stack Developer</p>
+                <h1>Building things<br>that <em>actually work</em>.</h1>
+                <p class="hero-desc">
+                    4+ years of professional experience shipping scalable web
+                    applications — from backend APIs
+                    and microservices to polished frontends. Based in Fort
+                    Worth, TX.
+                </p>
+                <div class="hero-cta">
+                    <a class="btn btn-primary" href="#contact">Get in touch</a>
+                    <a class="btn btn-outline" href="#experience">View my work
+                        ↓</a>
                 </div>
-                <div class="header-links">
-                    <a
-                        href="mailto:micah@example.com">micahpenney12@gmail.com</a>
-                    <a href="www.linkedin.com/in/micah-penney-6b0340155"
-                        target="_blank">LinkedIn</a>
-                    <a href="https://github.com/micahpenney12"
-                        target="_blank">GitHub</a>
-                    <a href="#">Resume PDF</a>
-                </div>
-            </header>
+            </div>
 
-            <hr>
-
-            <!-- ABOUT -->
-            <section>
-                <div class="section-label">About</div>
-                <div class="section-body">
-                    <p>I'm a developer focused on building clean, reliable
-                        software. I care about writing code that's easy to
-                        understand, maintain, and build on. Currently open to
-                        new opportunities.</p>
-                </div>
-            </section>
-
-            <hr>
-
-            <!-- EXPERIENCE -->
-            <section>
-                <div class="section-label">Experience</div>
-                <div class="section-body">
-
-                    <div class="entry">
-                        <div class="entry-meta">
-                            <span class="entry-org">Absolute Technology
-                                Solutions</span>
-                            <span class="entry-period">2021 — Present</span>
-                        </div>
-                        <div class="entry-role">Full-Stack Developer</div>
-                        <p class="entry-desc">What you did, what you built, and
-                            the impact it had. Use numbers when you can — they
-                            make a real difference on a resume.</p>
+            <div class="hero-graphic">
+                <div class="stat-cards">
+                    <div class="stat-card">
+                        <div class="num">4+</div>
+                        <div class="label">Years experience</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="num">3.69</div>
+                        <div class="label">CS GPA</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="num">12+</div>
+                        <div class="label">Languages & frameworks</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="num">∞</div>
+                        <div class="label">Things to learn</div>
                     </div>
                 </div>
-            </section>
-
-            <hr>
-
-            <!-- EDUCATION -->
-            <section>
-                <div class="section-label">Education</div>
-                <div class="section-body">
-
-                    <div class="entry">
-                        <div class="entry-meta">
-                            <span class="entry-org">LeTourneau University</span>
-                            <span class="entry-period">2017-2021</span>
-                        </div>
-                        <div class="entry-role">B.S. Computer Science</div>
-                        <p class="entry-desc">GPA: 3.69 &nbsp;·&nbsp; Relevant
-                            coursework, honors, or clubs worth mentioning.</p>
-                    </div>
-
-                </div>
-            </section>
-
-            <hr>
-
-            <!-- SKILLS -->
-            <section>
-                <div class="section-label">Skills</div>
-                <div class="section-body skills-body">
-                    <div class="skill-row">
-                        <span class="skill-key">Languages</span>
-                        <span class="skill-val">JavaScript, TypeScript, Python,
-                            SQL, HTML, CSS</span>
-                    </div>
-                    <div class="skill-row">
-                        <span class="skill-key">Frameworks</span>
-                        <span class="skill-val">React, Node.js, Express,
-                            Next.js</span>
-                    </div>
-                    <div class="skill-row">
-                        <span class="skill-key">Tools</span>
-                        <span class="skill-val">Git, Docker, AWS, Figma, VS
-                            Code</span>
+                <div class="tech-stack">
+                    <div class="ts-label">Core stack</div>
+                    <div class="tags">
+                        <span class="tag">PHP</span>
+                        <span class="tag">Laravel</span>
+                        <span class="tag">VueJS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Tailwind</span>
+                        <span class="tag">Git</span>
+                        <span class="tag">REST APIs</span>
                     </div>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <hr>
-
-            <!-- PROJECTS -->
-            <section>
-                <div class="section-label">Projects</div>
-                <div class="section-body">
-
-                    <div class="entry">
-                        <div class="entry-meta">
-                            <span class="entry-org"><a href="#"
-                                    class="entry-link">Project One ↗</a></span>
-                            <span class="entry-period">React · Node.js</span>
-                        </div>
-                        <p class="entry-desc">What it does and why you built it.
-                            One or two sentences is plenty.</p>
-                    </div>
-
-                    <div class="entry">
-                        <div class="entry-meta">
-                            <span class="entry-org"><a href="#"
-                                    class="entry-link">Project Two ↗</a></span>
-                            <span class="entry-period">Python ·
-                                PostgreSQL</span>
-                        </div>
-                        <p class="entry-desc">What it does and why you built it.
-                            One or two sentences is plenty.</p>
-                    </div>
-
-                    <div class="entry">
-                        <div class="entry-meta">
-                            <span class="entry-org"><a href="#"
-                                    class="entry-link">Project Three
-                                    ↗</a></span>
-                            <span class="entry-period">TypeScript · AWS</span>
-                        </div>
-                        <p class="entry-desc">What it does and why you built it.
-                            One or two sentences is plenty.</p>
-                    </div>
-
+        <!-- ABOUT -->
+        <section id="about">
+            <div class="about-grid fade-in">
+                <div class="about-text">
+                    <div class="section-label">About</div>
+                    <h2 class="section-title">Turning ideas into<br>real
+                        software</h2>
+                    <p>I'm a full-stack developer who graduated from LeTourneau
+                        University with a B.S. in Computer Science and went
+                        straight into professional development. Since then I've
+                        been building client-facing products, internal tools,
+                        and integrations at Absolute Technology Solutions.</p>
+                    <p>I care about writing code that's maintainable, fast, and
+                        actually solves the problem in front of me. I work
+                        across the whole stack — PHP/Laravel backends, VueJS
+                        frontends, SQL pipelines, API integrations, and
+                        microservices.</p>
+                    <p>I'm a Gold Key Honor Society honoree, hold a minor in
+                        Mathematics, and spent time teaching game development to
+                        kids at a Boys & Girls Club — a reminder that the best
+                        code is the kind someone else can understand.</p>
                 </div>
-            </section>
+                <div class="about-meta">
+                    <div class="meta-item">
+                        <div class="meta-key">Location</div>
+                        <div class="meta-val">Fort Worth, TX</div>
+                    </div>
+                    <div class="meta-item">
+                        <div class="meta-key">Education</div>
+                        <div class="meta-val">B.S. Computer
+                            Science<br>LeTourneau University, 2021</div>
+                    </div>
+                    <div class="meta-item">
+                        <div class="meta-key">Currently</div>
+                        <div class="meta-val">Full Stack Developer<br>Absolute
+                            Technology Solutions</div>
+                    </div>
+                    <div class="meta-item">
+                        <div class="meta-key">Open to</div>
+                        <div class="meta-val">New full-time opportunities</div>
+                    </div>
+                    <div class="meta-item">
+                        <div class="meta-key">Email</div>
+                        <div class="meta-val"><a
+                                href="mailto:micahpenney12@gmail.com"
+                                style="color:var(--blue); text-decoration:none;">micahpenney12@gmail.com</a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-            <hr>
+        <!-- EXPERIENCE -->
+        <section id="experience">
+            <div class="section-label fade-in">Experience</div>
+            <h2 class="section-title fade-in">Where I've worked</h2>
+            <div class="timeline">
+                <div class="tl-item fade-in">
+                    <div>
+                        <div class="tl-date">July 2021 — Present</div>
+                        <div class="tl-company">Absolute Technology
+                            Solutions</div>
+                    </div>
+                    <div class="tl-body">
+                        <div class="tl-title">Full Stack Developer</div>
+                        <p class="tl-desc">Building and maintaining web
+                            applications for a variety of clients — from
+                            e-commerce platforms to internal business tooling. I
+                            work closely with clients to scope features and ship
+                            them end-to-end.</p>
+                        <ul class="tl-highlights">
+                            <li>Designed and built a delivery estimation system
+                                forecasting customer order times, integrating
+                                PHP backend logic with a VueJS frontend and SQL
+                                pipeline</li>
+                            <li>Engineered a microservice connecting the
+                                Whataburger ticketing system to an internal IT
+                                platform via cross-system API integration</li>
+                            <li>Maintained PHP backends across production
+                                environments — auditing for performance,
+                                scalability, and security</li>
+                            <li>Led full website redesigns converting mockups
+                                into responsive, SEO-optimized sites using HTML,
+                                JavaScript, AJAX, and JSON</li>
+                            <li>Built client e-commerce and data-analysis
+                                platforms using Laravel and VueJS
+                                frameworks</li>
+                        </ul>
+                    </div>
+                </div>
 
-            <footer>
-                <span>Micah Penney</span>
-                <span>Updated February 2026</span>
-            </footer>
+                <div class="tl-item fade-in">
+                    <div>
+                        <div class="tl-date">2019 — 2021</div>
+                        <div class="tl-company">Boys & Girls Club</div>
+                    </div>
+                    <div class="tl-body">
+                        <div class="tl-title">Game Development Instructor</div>
+                        <p class="tl-desc">Volunteered as an instructor for an
+                            after-school game development program, teaching kids
+                            fundamentals of programming and game logic. A lesson
+                            in communicating complex ideas simply.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        </main>
+        <!-- SKILLS -->
+        <section id="skills">
+            <div class="section-label fade-in">Skills</div>
+            <h2 class="section-title fade-in">What I work with</h2>
+            <div class="skills-grid fade-in">
+                <div class="skill-group">
+                    <div class="sg-icon">⚙️</div>
+                    <div class="sg-name">Backend</div>
+                    <div class="sg-tags">
+                        <span class="sg-tag">PHP</span>
+                        <span class="sg-tag">Laravel</span>
+                        <span class="sg-tag">Python</span>
+                        <span class="sg-tag">Java</span>
+                        <span class="sg-tag">C#</span>
+                        <span class="sg-tag">C++</span>
+                        <span class="sg-tag">REST APIs</span>
+                        <span class="sg-tag">Microservices</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <div class="sg-icon">🎨</div>
+                    <div class="sg-name">Frontend</div>
+                    <div class="sg-tags">
+                        <span class="sg-tag">VueJS</span>
+                        <span class="sg-tag">React</span>
+                        <span class="sg-tag">JavaScript</span>
+                        <span class="sg-tag">TypeScript</span>
+                        <span class="sg-tag">HTML</span>
+                        <span class="sg-tag">CSS</span>
+                        <span class="sg-tag">Tailwind</span>
+                        <span class="sg-tag">jQuery</span>
+                        <span class="sg-tag">WordPress</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <div class="sg-icon">🗄️</div>
+                    <div class="sg-name">Data & Infrastructure</div>
+                    <div class="sg-tags">
+                        <span class="sg-tag">SQL</span>
+                        <span class="sg-tag">Git</span>
+                        <span class="sg-tag">Bitbucket</span>
+                        <span class="sg-tag">Linux</span>
+                        <span class="sg-tag">AJAX</span>
+                        <span class="sg-tag">JSON</span>
+                        <span class="sg-tag">REGEX</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <div class="sg-icon">🔄</div>
+                    <div class="sg-name">Process</div>
+                    <div class="sg-tags">
+                        <span class="sg-tag">Agile</span>
+                        <span class="sg-tag">SDLC</span>
+                        <span class="sg-tag">OOP</span>
+                        <span class="sg-tag">Code Review</span>
+                        <span class="sg-tag">Client Communication</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <div class="sg-icon">🚀</div>
+                    <div class="sg-name">Currently Exploring</div>
+                    <div class="sg-tags">
+                        <span class="sg-tag">LLM Integration</span>
+                        <span class="sg-tag">AI Workflows</span>
+                        <span class="sg-tag">AWS</span>
+                        <span class="sg-tag">Node.js</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <div class="sg-icon">🎓</div>
+                    <div class="sg-name">Education</div>
+                    <div class="sg-tags">
+                        <span class="sg-tag">B.S. Computer Science</span>
+                        <span class="sg-tag">Minor: Mathematics</span>
+                        <span class="sg-tag">Gold Key Honor Society</span>
+                        <span class="sg-tag">GPA 3.69</span>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        <script src="script.js"></script>
+        <!-- EDUCATION -->
+        <section id="education">
+            <div class="section-label fade-in">Education</div>
+            <h2 class="section-title fade-in">Academic background</h2>
+            <div class="edu-card fade-in">
+                <div>
+                    <div class="edu-degree">B.S. Computer Science</div>
+                    <div class="edu-school">LeTourneau University · Longview,
+                        TX</div>
+                    <ul class="edu-details">
+                        <li>GPA: 3.69 / 4.0</li>
+                        <li>Minor in Mathematics</li>
+                        <li>Gold Key Honor Society</li>
+                        <li>Instructor for after-school game development program
+                            at Boys &amp; Girls Club</li>
+                    </ul>
+                </div>
+                <div class="edu-year">2021</div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <div class="contact-grid fade-in">
+                <div>
+                    <div class="section-label">Contact</div>
+                    <h2 class="section-title">Let's work<br>together.</h2>
+                    <p class="contact-desc">I'm currently open to new full-time
+                        opportunities. If you're building something interesting
+                        and need a developer who cares about quality and
+                        ownership, reach out.</p>
+                    <div class="contact-links">
+                        <a class="contact-link"
+                            href="mailto:micahpenney12@gmail.com">
+                            <span>✉️</span> micahpenney12@gmail.com
+                        </a>
+                        <a class="contact-link" href="tel:2542052648">
+                            <span>📞</span> (254) 205-2648
+                        </a>
+                        <a class="contact-link"
+                            href="https://github.com/micahpenney12"
+                            target="_blank">
+                            <span>💻</span> github.com/micahpenney12
+                        </a>
+                        <a class="contact-link"
+                            href="https://www.linkedin.com/in/micah-penney-6b0340155"
+                            target="_blank">
+                            <span>🔗</span> linkedin.com/in/micah-penney
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <div class="availability-badge">
+                        <span class="pulse"></span>
+                        Open to new opportunities
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>© 2026 Micah Penney</p>
+            <p>Built with care · Fort Worth, TX</p>
+        </footer>
     </body>
 </html>
