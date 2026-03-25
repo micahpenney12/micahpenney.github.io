@@ -1,5 +1,5 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
- 
+
 :root {
   --ink: #0f0f14;
   --blue: #1457a8;
@@ -108,7 +108,7 @@ nav {
   transform: translateY(-1px);
 }
 
-/* Hero graphic */
+/* ── HERO GRAPHIC ── */
 .hero-graphic {
   padding-top: 64px;
   display: flex; flex-direction: column; gap: 1rem;
@@ -116,7 +116,7 @@ nav {
 }
 @keyframes fadeUp {
   from { opacity: 0; transform: translateY(24px); }
-  to { opacity: 1; transform: translateY(0); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 .stat-cards {
   display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
@@ -179,15 +179,10 @@ section { padding: 6rem; border-bottom: 1px solid var(--line); }
 .tl-item {
   display: grid; grid-template-columns: 180px 1fr;
   gap: 0 2.5rem; padding: 2.5rem 0; border-top: 1px solid var(--line);
-  position: relative;
 }
 .tl-item:first-child { border-top: none; }
-.tl-date {
-  font-size: 0.82rem; font-weight: 500; color: var(--soft);
-  padding-top: 0.25rem; line-height: 1.4;
-}
+.tl-date { font-size: 0.82rem; font-weight: 500; color: var(--soft); padding-top: 0.25rem; line-height: 1.4; }
 .tl-company { font-size: 0.78rem; color: var(--blue); font-weight: 600; margin-top: 0.2rem; }
-.tl-body {}
 .tl-title { font-family: var(--serif); font-size: 1.35rem; color: var(--ink); margin-bottom: 0.8rem; }
 .tl-desc { font-size: 0.93rem; color: var(--mid); line-height: 1.75; font-weight: 300; margin-bottom: 1rem; }
 .tl-highlights { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
@@ -230,8 +225,7 @@ section { padding: 6rem; border-bottom: 1px solid var(--line); }
 .edu-details li::before { content: '·'; position: absolute; left: 0; color: var(--blue); }
 .edu-year {
   font-family: var(--serif); font-size: 2.2rem; color: var(--blue-light);
-  font-weight: 400; white-space: nowrap; line-height: 1;
-  padding-top: 0.2rem;
+  font-weight: 400; white-space: nowrap; line-height: 1; padding-top: 0.2rem;
 }
 
 /* ── CONTACT ── */
@@ -262,8 +256,8 @@ section { padding: 6rem; border-bottom: 1px solid var(--line); }
   animation: pulse 2s infinite;
 }
 @keyframes pulse {
-  0% { box-shadow: 0 0 0 0 rgba(74,222,128,0.4); }
-  70% { box-shadow: 0 0 0 8px rgba(74,222,128,0); }
+  0%   { box-shadow: 0 0 0 0 rgba(74,222,128,0.4); }
+  70%  { box-shadow: 0 0 0 8px rgba(74,222,128,0); }
   100% { box-shadow: 0 0 0 0 rgba(74,222,128,0); }
 }
 
